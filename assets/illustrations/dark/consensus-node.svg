@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <clipPath id="si-09-back-dark">
+      <rect x="0" y="0" width="240" height="122"/>
+    </clipPath>
+    <clipPath id="si-09-front-dark">
+      <rect x="0" y="122" width="240" height="118"/>
+    </clipPath>
+  </defs>
+  <!-- Back Half of Closed Orbit Rings -->
+  <g clip-path="url(#si-09-back-dark)">
+    <ellipse cx="120" cy="120" rx="84" ry="30" transform="rotate(-26 120 120)" stroke="#FFFFFF" stroke-width="4.5"/>
+    <ellipse cx="120" cy="120" rx="84" ry="30" transform="rotate(26 120 120)" stroke="#00C853" stroke-width="4.5"/>
+  </g>
+  <!-- Central Calibrated 30° Iso Cube -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="120,66 168,94 120,122 72,94" fill="#FFFFFF"/>
+    <polygon points="72,94 120,122 120,174 72,146" fill="#D4FF2A"/>
+    <polygon points="120,122 168,94 168,146 120,174" fill="#00C853"/>
+  </g>
+  <!-- Front Half of Closed Orbit Rings -->
+  <g clip-path="url(#si-09-front-dark)">
+    <ellipse cx="120" cy="120" rx="84" ry="30" transform="rotate(-26 120 120)" stroke="#FFFFFF" stroke-width="4.5"/>
+    <ellipse cx="120" cy="120" rx="84" ry="30" transform="rotate(26 120 120)" stroke="#00C853" stroke-width="4.5"/>
+  </g>
+  <circle cx="182" cy="148" r="8" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="58" cy="148" r="8" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+</svg>

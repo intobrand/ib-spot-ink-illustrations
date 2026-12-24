@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <g transform="translate(7, 7)">
+    <polygon points="120,34 182,56 182,130 156,174 120,202 84,174 58,130 58,56" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <polygon points="120,34 58,56 58,130 84,174 120,202" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="120,34 182,56 182,130 156,174 120,202" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round">
+    <line x1="72" y1="74" x2="108" y2="74"/>
+    <line x1="68" y1="94" x2="94" y2="94"/>
+    <line x1="68" y1="138" x2="94" y2="138"/>
+    <line x1="80" y1="158" x2="108" y2="158"/>
+  </g>
+  <polygon points="108,86 132,86 148,102 148,126 132,142 108,142 92,126 92,102" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="108" r="7.5" fill="#0A0A0A"/>
+  <polygon points="116,113 124,113 127,130 113,130" fill="#0A0A0A"/>
+</svg>

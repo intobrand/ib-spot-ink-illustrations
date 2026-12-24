@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <g transform="translate(7, 7)">
+    <circle cx="120" cy="120" r="74" fill="#2B302D" stroke="#FFFFFF" stroke-width="4.5"/>
+  </g>
+  <circle cx="120" cy="120" r="74" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="120" cy="120" r="56" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <g stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round">
+    <line x1="120" y1="70" x2="120" y2="80"/>
+    <line x1="120" y1="160" x2="120" y2="170"/>
+    <line x1="70" y1="120" x2="80" y2="120"/>
+    <line x1="160" y1="120" x2="170" y2="120"/>
+    <line x1="85" y1="85" x2="92" y2="92"/>
+    <line x1="148" y1="148" x2="155" y2="155"/>
+    <line x1="155" y1="85" x2="148" y2="92"/>
+    <line x1="92" y1="148" x2="85" y2="155"/>
+  </g>
+  <circle cx="120" cy="120" r="30" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5"/>
+  <line x1="120" y1="100" x2="120" y2="140" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="100" y1="120" x2="140" y2="120" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="120" cy="120" r="8" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <!-- Bottom Tier -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="120,126 184,162 120,198 56,162" fill="#FFFFFF"/>
+    <polygon points="56,144 120,180 120,198 56,162" fill="#D4FF2A"/>
+    <polygon points="120,180 184,144 184,162 120,198" fill="#00C853"/>
+    <polygon points="120,108 184,144 120,180 56,144" fill="#FFFFFF"/>
+  </g>
+  <!-- Middle Tier -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="56,112 120,148 120,166 56,130" fill="#D4FF2A"/>
+    <polygon points="120,148 184,112 184,130 120,166" fill="#00C853"/>
+    <polygon points="120,76 184,112 120,148 56,112" fill="#FFFFFF"/>
+  </g>
+  <!-- Top Tier -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="56,80 120,116 120,134 56,98" fill="#D4FF2A"/>
+    <polygon points="120,116 184,80 184,98 120,134" fill="#00C853"/>
+    <polygon points="120,44 184,80 120,116 56,80" fill="#FFFFFF"/>
+  </g>
+  <g stroke="#0A0A0A" stroke-width="2.25">
+    <line x1="88" y1="62" x2="152" y2="98"/>
+    <line x1="152" y1="62" x2="88" y2="98"/>
+  </g>
+  <polygon points="120,70 136,80 120,90 104,80" fill="#00C853" stroke="#0A0A0A" stroke-width="2.25"/>
+</svg>

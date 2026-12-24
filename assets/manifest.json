@@ -1,0 +1,626 @@
+{
+  "style_id": "ib-spot-ink-illustrations",
+  "display_name": "Spot Ink Illustrations",
+  "version": "1.0.0",
+  "total_illustrations": 30,
+  "total_files": 60,
+  "canvas": "240x240",
+  "safe_inset": 24,
+  "polarities": [
+    "light",
+    "dark"
+  ],
+  "domains": {
+    "SaaS": 10,
+    "AI": 10,
+    "Web3": 10
+  },
+  "flush_shadow_count": 4,
+  "keyline_master": "assets/keyline-grid-240px.svg",
+  "illustrations": [
+    {
+      "id": "01",
+      "slug": "turbo-inbox",
+      "title": "Turbo Inbox",
+      "light_file": "assets/illustrations/light/turbo-inbox.svg",
+      "dark_file": "assets/illustrations/dark/turbo-inbox.svg",
+      "domain": "SaaS",
+      "projection": "modeB",
+      "keyline": "horizontal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/turbo-inbox.svg",
+        "dark": "assets/illustrations/dark/turbo-inbox.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "dcf7cd293b3b29904f82f5b56e239db0301b7e612170f5fd9b55758061470e99",
+        "dark": "e5bbcdb369fd4772ef584ae4b7693d4edfb13ddacd144c900274d65882312e54"
+      }
+    },
+    {
+      "id": "02",
+      "slug": "neural-prism",
+      "title": "Neural Prism",
+      "light_file": "assets/illustrations/light/neural-prism.svg",
+      "dark_file": "assets/illustrations/dark/neural-prism.svg",
+      "domain": "AI",
+      "projection": "modeA",
+      "keyline": "circle",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/neural-prism.svg",
+        "dark": "assets/illustrations/dark/neural-prism.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "7044c77e786a635042ecdd013010445aae318d5cab5746848ea3ad6be4ba372f",
+        "dark": "6b00646d6387a834f0a0c94dd40a305e079852f1f6a8b7257f775b5c901a4d67"
+      }
+    },
+    {
+      "id": "03",
+      "slug": "code-coil",
+      "title": "Code Coil",
+      "light_file": "assets/illustrations/light/code-coil.svg",
+      "dark_file": "assets/illustrations/dark/code-coil.svg",
+      "domain": "SaaS",
+      "projection": "modeA",
+      "keyline": "square",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/code-coil.svg",
+        "dark": "assets/illustrations/dark/code-coil.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "04a664cfd364b3118f0dd339a81081e19fb28604b16be257f7b547d83e489a83",
+        "dark": "04a664cfd364b3118f0dd339a81081e19fb28604b16be257f7b547d83e489a83"
+      }
+    },
+    {
+      "id": "04",
+      "slug": "sync-magnet",
+      "title": "Sync Magnet",
+      "light_file": "assets/illustrations/light/sync-magnet.svg",
+      "dark_file": "assets/illustrations/dark/sync-magnet.svg",
+      "domain": "SaaS",
+      "projection": "modeB",
+      "keyline": "diagonal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/sync-magnet.svg",
+        "dark": "assets/illustrations/dark/sync-magnet.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "87ee1fa9876e99cea02da5faeb356776f207a9052c66a3496bafacd65562bbfa",
+        "dark": "3fa256118a24cc925a09b31609466d29dfa96010a9683ff25d6db902d3f32f67"
+      }
+    },
+    {
+      "id": "05",
+      "slug": "chain-bridge",
+      "title": "Chain Bridge",
+      "light_file": "assets/illustrations/light/chain-bridge.svg",
+      "dark_file": "assets/illustrations/dark/chain-bridge.svg",
+      "domain": "Web3",
+      "projection": "modeA",
+      "keyline": "horizontal",
+      "flush_ground_shadow": true,
+      "files": {
+        "light": "assets/illustrations/light/chain-bridge.svg",
+        "dark": "assets/illustrations/dark/chain-bridge.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "2c80c19e93c534caa43e2905eedaec19d58273de02d8bbf8ee07bdbf01d0ac00",
+        "dark": "04da9c024958ef966cb2b88b295aebea7e0eb26faef34e4777296cf8cfbd043a"
+      }
+    },
+    {
+      "id": "06",
+      "slug": "passkey-token",
+      "title": "Passkey Token",
+      "light_file": "assets/illustrations/light/passkey-token.svg",
+      "dark_file": "assets/illustrations/dark/passkey-token.svg",
+      "domain": "Web3",
+      "projection": "modeB",
+      "keyline": "diagonal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/passkey-token.svg",
+        "dark": "assets/illustrations/dark/passkey-token.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "3924b6ea0b136a59fde8b8140650767bc0079993acad99f14f7bdcd31fb11548",
+        "dark": "32a598c8cd2ac20f5e77140d29038ad6939cb15113e6cd27a32b620152b658f2"
+      }
+    },
+    {
+      "id": "07",
+      "slug": "stack-engine",
+      "title": "Stack Engine",
+      "light_file": "assets/illustrations/light/stack-engine.svg",
+      "dark_file": "assets/illustrations/dark/stack-engine.svg",
+      "domain": "SaaS",
+      "projection": "modeC",
+      "keyline": "square",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/stack-engine.svg",
+        "dark": "assets/illustrations/dark/stack-engine.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "d0cd65cd7d4304b037330fc648f9ecac1e87ea3839fcb73997daed6b67cbfef7",
+        "dark": "d0cd65cd7d4304b037330fc648f9ecac1e87ea3839fcb73997daed6b67cbfef7"
+      }
+    },
+    {
+      "id": "08",
+      "slug": "mainnet-launch",
+      "title": "Mainnet Launch",
+      "light_file": "assets/illustrations/light/mainnet-launch.svg",
+      "dark_file": "assets/illustrations/dark/mainnet-launch.svg",
+      "domain": "Web3",
+      "projection": "modeB",
+      "keyline": "diagonal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/mainnet-launch.svg",
+        "dark": "assets/illustrations/dark/mainnet-launch.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "0663a8fab6406fd9d738281d2189dc9bd9cfd260e2ef713e17c1e7a9b661d1e2",
+        "dark": "cc0aafc5754a4061e41f66aca82688d59e6d44d209b6930c3de7fd3deed7342c"
+      }
+    },
+    {
+      "id": "09",
+      "slug": "consensus-node",
+      "title": "Consensus Node",
+      "light_file": "assets/illustrations/light/consensus-node.svg",
+      "dark_file": "assets/illustrations/dark/consensus-node.svg",
+      "domain": "Web3",
+      "projection": "modeC",
+      "keyline": "circle",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/consensus-node.svg",
+        "dark": "assets/illustrations/dark/consensus-node.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "855ee51d0b804e2a88d732b2f5c59bfbfa19f45c0533547f1cb36eb1f402edf4",
+        "dark": "0ef5dcf4110f81389ee7bb82ef497f840a92ab31d0488d041cab2d17a1fea14d"
+      }
+    },
+    {
+      "id": "10",
+      "slug": "data-funnel",
+      "title": "Data Funnel",
+      "light_file": "assets/illustrations/light/data-funnel.svg",
+      "dark_file": "assets/illustrations/dark/data-funnel.svg",
+      "domain": "AI",
+      "projection": "modeA",
+      "keyline": "vertical",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/data-funnel.svg",
+        "dark": "assets/illustrations/dark/data-funnel.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "e40526a23014e1351bab85195e60390e7d63128f44c9957b28a29126f0da2a4b",
+        "dark": "e40526a23014e1351bab85195e60390e7d63128f44c9957b28a29126f0da2a4b"
+      }
+    },
+    {
+      "id": "11",
+      "slug": "vault-dial",
+      "title": "Vault Dial",
+      "light_file": "assets/illustrations/light/vault-dial.svg",
+      "dark_file": "assets/illustrations/dark/vault-dial.svg",
+      "domain": "Web3",
+      "projection": "modeB",
+      "keyline": "circle",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/vault-dial.svg",
+        "dark": "assets/illustrations/dark/vault-dial.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "32860d06dce25b5b86713c858885d3a0e5d4b2c95dbeed25dea892ce49c0e15c",
+        "dark": "8d256725ce3dd48627ba1b67dccc59b056ed98bc69ddc896d747561e99f7691a"
+      }
+    },
+    {
+      "id": "12",
+      "slug": "telemetry-node",
+      "title": "Telemetry Node",
+      "light_file": "assets/illustrations/light/telemetry-node.svg",
+      "dark_file": "assets/illustrations/dark/telemetry-node.svg",
+      "domain": "SaaS",
+      "projection": "modeA",
+      "keyline": "horizontal",
+      "flush_ground_shadow": true,
+      "files": {
+        "light": "assets/illustrations/light/telemetry-node.svg",
+        "dark": "assets/illustrations/dark/telemetry-node.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "1a93e31858835ea82d136f6626f8901a0eef92c0cec3cb80989d067e679d90e5",
+        "dark": "22dee6abbb8b4c49b110e9a2d32d916812c80c3654e32f0fd3c1eefef58e6ed4"
+      }
+    },
+    {
+      "id": "13",
+      "slug": "prompt-matrix",
+      "title": "Prompt Matrix",
+      "light_file": "assets/illustrations/light/prompt-matrix.svg",
+      "dark_file": "assets/illustrations/dark/prompt-matrix.svg",
+      "domain": "AI",
+      "projection": "modeB",
+      "keyline": "horizontal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/prompt-matrix.svg",
+        "dark": "assets/illustrations/dark/prompt-matrix.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "fada5de3f796ceac75f0f90d46f87ae751b2bc90124fde91cc66cb67deae8601",
+        "dark": "7a522ec3dfc7707679edf88291d1751aafb466fb8075605be764b440ab0e3e4c"
+      }
+    },
+    {
+      "id": "14",
+      "slug": "token-mint",
+      "title": "Token Mint",
+      "light_file": "assets/illustrations/light/token-mint.svg",
+      "dark_file": "assets/illustrations/dark/token-mint.svg",
+      "domain": "Web3",
+      "projection": "modeC",
+      "keyline": "vertical",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/token-mint.svg",
+        "dark": "assets/illustrations/dark/token-mint.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "3286c4b68ec7ccb2c57475c92cf8f3c0cd1d9e62cf0c63c3ef9665507d995b03",
+        "dark": "c7a37d4dd93abc5fb74614e15e5d213e732afbdbf8a8f9e23dd2718562330a65"
+      }
+    },
+    {
+      "id": "15",
+      "slug": "cloud-mesh",
+      "title": "Cloud Mesh",
+      "light_file": "assets/illustrations/light/cloud-mesh.svg",
+      "dark_file": "assets/illustrations/dark/cloud-mesh.svg",
+      "domain": "SaaS",
+      "projection": "modeA",
+      "keyline": "circle",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/cloud-mesh.svg",
+        "dark": "assets/illustrations/dark/cloud-mesh.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "0a3cfe6b3c0d49404b4c6ad5b7229940c1ad83c48dc76d3713b1286e9f648f75",
+        "dark": "0a3cfe6b3c0d49404b4c6ad5b7229940c1ad83c48dc76d3713b1286e9f648f75"
+      }
+    },
+    {
+      "id": "16",
+      "slug": "cold-vault",
+      "title": "Cold Vault",
+      "light_file": "assets/illustrations/light/cold-vault.svg",
+      "dark_file": "assets/illustrations/dark/cold-vault.svg",
+      "domain": "Web3",
+      "projection": "modeA",
+      "keyline": "square",
+      "flush_ground_shadow": true,
+      "files": {
+        "light": "assets/illustrations/light/cold-vault.svg",
+        "dark": "assets/illustrations/dark/cold-vault.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "ad1b4036fa275d76c51b12de85d97e0abc993a0889d3517106f501ba5c4c4a1c",
+        "dark": "8952972724ed8dfd604888ba9c626e97dd699861506aa8a89e4d8a77703849b2"
+      }
+    },
+    {
+      "id": "17",
+      "slug": "neural-routing",
+      "title": "Neural Routing",
+      "light_file": "assets/illustrations/light/neural-routing.svg",
+      "dark_file": "assets/illustrations/dark/neural-routing.svg",
+      "domain": "AI",
+      "projection": "modeB",
+      "keyline": "diagonal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/neural-routing.svg",
+        "dark": "assets/illustrations/dark/neural-routing.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "935d5e6c1e184c8eb40149afb78da7d149d1fff1a66236a19acd3f11af8afbe8",
+        "dark": "b902aae7a7a7e8c3e5ae8e5faf512992e3e6568589bd5578b64a75f0bf901dc7"
+      }
+    },
+    {
+      "id": "18",
+      "slug": "context-window",
+      "title": "Context Window",
+      "light_file": "assets/illustrations/light/context-window.svg",
+      "dark_file": "assets/illustrations/dark/context-window.svg",
+      "domain": "AI",
+      "projection": "modeA",
+      "keyline": "horizontal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/context-window.svg",
+        "dark": "assets/illustrations/dark/context-window.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "13bbf6efdb2c56f3da05328971eeaa39d01676dd67e9541a74aec8c9b5960a9f",
+        "dark": "13bbf6efdb2c56f3da05328971eeaa39d01676dd67e9541a74aec8c9b5960a9f"
+      }
+    },
+    {
+      "id": "19",
+      "slug": "smart-contract",
+      "title": "Smart Contract",
+      "light_file": "assets/illustrations/light/smart-contract.svg",
+      "dark_file": "assets/illustrations/dark/smart-contract.svg",
+      "domain": "Web3",
+      "projection": "modeB",
+      "keyline": "vertical",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/smart-contract.svg",
+        "dark": "assets/illustrations/dark/smart-contract.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "d302e3dd35184aea7783e0f422d5974c50cf93545eeed5215ab7e40fa296045f",
+        "dark": "936946f6c13a1ad1c268951bbc5accdd01b59c85bb302e8a60ae3b1964411fee"
+      }
+    },
+    {
+      "id": "20",
+      "slug": "webhook-relay",
+      "title": "Webhook Relay",
+      "light_file": "assets/illustrations/light/webhook-relay.svg",
+      "dark_file": "assets/illustrations/dark/webhook-relay.svg",
+      "domain": "SaaS",
+      "projection": "modeB",
+      "keyline": "diagonal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/webhook-relay.svg",
+        "dark": "assets/illustrations/dark/webhook-relay.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "9aabe2e035a485f64f0fc618393823c552eb84a2ed264d808f54ab6b0306df28",
+        "dark": "46b960c384cc6e4cb01c6a6f1d841976b46a78657a952cfdabb525f7a81a8838"
+      }
+    },
+    {
+      "id": "21",
+      "slug": "vector-lattice",
+      "title": "Vector Lattice",
+      "light_file": "assets/illustrations/light/vector-lattice.svg",
+      "dark_file": "assets/illustrations/dark/vector-lattice.svg",
+      "domain": "AI",
+      "projection": "modeC",
+      "keyline": "square",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/vector-lattice.svg",
+        "dark": "assets/illustrations/dark/vector-lattice.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "3bb4d0949dfa734a274a48ea8a65a20686693ad7c7ce38634b64b3fbd81e838a",
+        "dark": "3d13012bb3349797c1eb8b096cecec38e12f4717068ed8b55eec52d6aff81109"
+      }
+    },
+    {
+      "id": "22",
+      "slug": "api-gateway",
+      "title": "API Gateway",
+      "light_file": "assets/illustrations/light/api-gateway.svg",
+      "dark_file": "assets/illustrations/dark/api-gateway.svg",
+      "domain": "SaaS",
+      "projection": "modeA",
+      "keyline": "vertical",
+      "flush_ground_shadow": true,
+      "files": {
+        "light": "assets/illustrations/light/api-gateway.svg",
+        "dark": "assets/illustrations/dark/api-gateway.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "94c78d700a2580779d0c3d953a1a2b2431f274c728553b0bd5b5459d42264edd",
+        "dark": "eba0d0acdd550edc467ebf500970d251a1d60d3b98b492e757bf7d3cc173845f"
+      }
+    },
+    {
+      "id": "23",
+      "slug": "zero-trust-shield",
+      "title": "Zero-Trust Shield",
+      "light_file": "assets/illustrations/light/zero-trust-shield.svg",
+      "dark_file": "assets/illustrations/dark/zero-trust-shield.svg",
+      "domain": "Web3",
+      "projection": "modeB",
+      "keyline": "vertical",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/zero-trust-shield.svg",
+        "dark": "assets/illustrations/dark/zero-trust-shield.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "143b1b1522fce47701c671b43ceaadc701c5fc7a9b6530ddf2c829bde7f4c097",
+        "dark": "fb371a53d170b1447dd55c7ba559cc576ff44266900a905801256cda6f33021d"
+      }
+    },
+    {
+      "id": "24",
+      "slug": "eval-scale",
+      "title": "Eval Scale",
+      "light_file": "assets/illustrations/light/eval-scale.svg",
+      "dark_file": "assets/illustrations/dark/eval-scale.svg",
+      "domain": "AI",
+      "projection": "modeA",
+      "keyline": "horizontal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/eval-scale.svg",
+        "dark": "assets/illustrations/dark/eval-scale.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "4425a406a6e4c56582166663835c2bdbef884c9004199cfb45b0a66d54b2c62c",
+        "dark": "1a6e690c437a4e391fd278b3783a9909f7b4d4587b26e5bdd0fe307043267bf6"
+      }
+    },
+    {
+      "id": "25",
+      "slug": "agent-swarm",
+      "title": "Agent Swarm",
+      "light_file": "assets/illustrations/light/agent-swarm.svg",
+      "dark_file": "assets/illustrations/dark/agent-swarm.svg",
+      "domain": "AI",
+      "projection": "modeC",
+      "keyline": "circle",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/agent-swarm.svg",
+        "dark": "assets/illustrations/dark/agent-swarm.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "3e0a9000ae09bf5752bbb91a57e551652c7a5b8f51b589a93b2bfe06651be569",
+        "dark": "0320c4b2f53f41a4d85ca70f320973dc8f941395734771a8c9077a22e040d8e9"
+      }
+    },
+    {
+      "id": "26",
+      "slug": "deploy-pipeline",
+      "title": "Deploy Pipeline",
+      "light_file": "assets/illustrations/light/deploy-pipeline.svg",
+      "dark_file": "assets/illustrations/dark/deploy-pipeline.svg",
+      "domain": "SaaS",
+      "projection": "modeA",
+      "keyline": "horizontal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/deploy-pipeline.svg",
+        "dark": "assets/illustrations/dark/deploy-pipeline.svg"
+      },
+      "category": "SaaS",
+      "sha256": {
+        "light": "94f33f0f0f59544b3649afb995e57ca4a244d589683b4b8322172aaaa25dd5a6",
+        "dark": "e419c16ddef1ac6f092b9a7ad07b4c2bb213f3ee7a729664f7300dc5d5fea8d9"
+      }
+    },
+    {
+      "id": "27",
+      "slug": "feature-flag",
+      "title": "Feature Flag",
+      "light_file": "assets/illustrations/light/feature-flag.svg",
+      "dark_file": "assets/illustrations/dark/feature-flag.svg",
+      "files": {
+        "light": "assets/illustrations/light/feature-flag.svg",
+        "dark": "assets/illustrations/dark/feature-flag.svg"
+      },
+      "domain": "SaaS",
+      "projection": "modeB",
+      "keyline": "vertical",
+      "flush_ground_shadow": false,
+      "category": "SaaS",
+      "sha256": {
+        "light": "cbe468b3a699b341ae1e4dc47c9f85f8152e9b0e71d8ff177438c8653f4ea99d",
+        "dark": "2a32c227537701c599f8d6bfb11a8a484fb722b9b9543a713271b901ec89d8cf"
+      }
+    },
+    {
+      "id": "28",
+      "slug": "token-stream",
+      "title": "Token Stream",
+      "light_file": "assets/illustrations/light/token-stream.svg",
+      "dark_file": "assets/illustrations/dark/token-stream.svg",
+      "domain": "AI",
+      "projection": "modeA",
+      "keyline": "horizontal",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/token-stream.svg",
+        "dark": "assets/illustrations/dark/token-stream.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "069f1b1988050a472bc3dd0a2707e863c64cf967144a4b4c61d6f5f95b999c0c",
+        "dark": "3af1fa2a5c431687b07710a713258c186e9a0e31d4360b37de29947d68ff8a74"
+      }
+    },
+    {
+      "id": "29",
+      "slug": "liquidity-pool",
+      "title": "Liquidity Pool",
+      "light_file": "assets/illustrations/light/liquidity-pool.svg",
+      "dark_file": "assets/illustrations/dark/liquidity-pool.svg",
+      "domain": "Web3",
+      "projection": "modeC",
+      "keyline": "square",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/liquidity-pool.svg",
+        "dark": "assets/illustrations/dark/liquidity-pool.svg"
+      },
+      "category": "Web3",
+      "sha256": {
+        "light": "3c4fde0cc7e7dca0d9e599e3f568515a19a81f48d39a31a3c9ef92b605504095",
+        "dark": "18006bef8d34312d94076c592c485d221d4d7a6d80de1f1acc53d4ff153a3b87"
+      }
+    },
+    {
+      "id": "30",
+      "slug": "synthetic-core",
+      "title": "Synthetic Core",
+      "light_file": "assets/illustrations/light/synthetic-core.svg",
+      "dark_file": "assets/illustrations/dark/synthetic-core.svg",
+      "domain": "AI",
+      "projection": "modeC",
+      "keyline": "circle",
+      "flush_ground_shadow": false,
+      "files": {
+        "light": "assets/illustrations/light/synthetic-core.svg",
+        "dark": "assets/illustrations/dark/synthetic-core.svg"
+      },
+      "category": "AI",
+      "sha256": {
+        "light": "c7ad0aae41ea02b9e5941c048e73ef6552248da5b9d2c625b01807223c90cab3",
+        "dark": "d1bdf790c03198b7a5dbcd810420e23cfd63df4ee2b024ca2efaa1c6f7647aad"
+      }
+    }
+  ],
+  "canvas_frame": "assets/canvas-frame-240px.svg",
+  "name": "ib-spot-ink-illustrations",
+  "total_subjects": 30,
+  "svg_count": 60
+}

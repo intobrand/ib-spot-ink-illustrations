@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <clipPath id="si-27-card-dark">
+      <rect x="54" y="38" width="128" height="160" rx="14"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(7, 7)">
+    <rect x="54" y="38" width="128" height="160" rx="14" fill="#2B302D" stroke="#FFFFFF" stroke-width="4.5"/>
+  </g>
+  <rect x="54" y="38" width="128" height="160" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <g clip-path="url(#si-27-card-dark)">
+    <rect x="54" y="38" width="128" height="36" fill="#00C853"/>
+    <line x1="54" y1="74" x2="182" y2="74" stroke="#0A0A0A" stroke-width="4.5"/>
+  </g>
+  <rect x="54" y="38" width="128" height="160" rx="14" fill="none" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <g stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round">
+    <line x1="70" y1="56" x2="86" y2="56"/>
+    <line x1="94" y1="56" x2="104" y2="56"/>
+  </g>
+  <rect x="132" y="49" width="34" height="14" rx="7" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="2.25"/>
+  <rect x="70" y="90" width="96" height="40" rx="20" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5"/>
+  <line x1="92" y1="102" x2="92" y2="118" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="146" cy="110" r="14" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="146" cy="110" r="4" fill="#0A0A0A"/>
+  <line x1="70" y1="142" x2="166" y2="142" stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round"/>
+  <rect x="70" y="152" width="96" height="32" rx="16" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <g stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round">
+    <line x1="122" y1="168" x2="150" y2="168"/>
+    <line x1="136" y1="162" x2="136" y2="174"/>
+  </g>
+  <circle cx="88" cy="168" r="11" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="88" cy="168" r="3" fill="#0A0A0A"/>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "style_id": "ib-spot-ink-illustrations",
+  "display_name": "Spot Ink Illustrations",
+  "version": "1.0.0",
+  "status": "Release v1.0.0 (30 Concepts / 60 Dual-Polarity SVGs)",
+  "canvas": {
+    "width": 240,
+    "height": 240,
+    "safe_inset": 24,
+    "background": "transparent",
+    "background_mode": "transparent"
+  },
+  "strokes": {
+    "outer": 4.5,
+    "detail": 2.25,
+    "linecap": "round",
+    "linejoin": "round"
+  },
+  "palette_light": {
+    "ink": "#0A0A0A",
+    "paper": "#FFFFFF",
+    "signal": "#00C853",
+    "highlight": "#D4FF2A"
+  },
+  "palette_dark": {
+    "canvas_ink": "#FFFFFF",
+    "internal_ink": "#0A0A0A",
+    "paper": "#FFFFFF",
+    "signal": "#00C853",
+    "highlight": "#D4FF2A",
+    "extrusion_wall": "#2B302D",
+    "recessed_facet": "#222724",
+    "ground_shadow": "#383E3A"
+  },
+  "light_angle_deg": -45,
+  "projection_modes": [
+    "modeA_0deg_flat",
+    "modeB_plus7_extrusion",
+    "modeC_30deg_isometric"
+  ],
+  "flush_shadow_budget_pct": 13.3,
+  "flush_shadow_assets": [
+    "05-chain-bridge",
+    "12-telemetry-node",
+    "16-cold-vault",
+    "22-api-gateway"
+  ],
+  "domains": {
+    "SaaS": 10,
+    "AI": 10,
+    "Web3": 10,
+    "total": 30,
+    "total_svg_files": 60
+  },
+  "name": "ib-spot-ink-illustrations",
+  "style": {
+    "audit_mode": "line-duotone",
+    "polarities": [
+      "light",
+      "dark"
+    ],
+    "primary_polarity": "light",
+    "forbid_filters": true,
+    "forbid_arc_commands": false,
+    "max_primitives": 320
+  },
+  "library_size": 30
+}

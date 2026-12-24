@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <!-- Back Dry Interior Cavity -->
+  <polygon points="120,50 186,88 186,112 120,150 54,112 54,88" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <line x1="120" y1="50" x2="120" y2="74" stroke="#0A0A0A" stroke-width="2.25"/>
+  <!-- Acid Lime Fluid Surface Plane (Exact 30° Diamond) -->
+  <polygon points="120,74 186,112 120,150 54,112" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="120,86 164,112 120,138 76,112" fill="none" stroke="#0A0A0A" stroke-width="2.25" stroke-linejoin="round"/>
+  <!-- Floating Isometric Asset Buoy -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="120,82 140,93.5 120,105 100,93.5" fill="#FFFFFF"/>
+    <polygon points="100,93.5 120,105 120,119 100,107.5" fill="#00C853"/>
+    <polygon points="120,105 140,93.5 140,107.5 120,119" fill="#0A0A0A"/>
+  </g>
+  <!-- Submerged Front Cutaway Walls (-45° Light Graded) -->
+  <polygon points="54,112 120,150 120,188 54,150" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="120,150 186,112 186,150 120,188" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Depth Calibration Ticks -->
+  <g stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round">
+    <line x1="68" y1="133" x2="88" y2="144.5"/>
+    <line x1="68" y1="146" x2="102" y2="165.5"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round">
+    <line x1="156" y1="144" x2="172" y2="135"/>
+    <line x1="142" y1="164" x2="172" y2="147"/>
+  </g>
+  <!-- Front Upper Open Cutaway Glass Frame Edges -->
+  <polyline points="54,88 120,126 186,88" fill="none" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="120" y1="126" x2="120" y2="188" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

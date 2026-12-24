@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <clipPath id="si-01-flap">
+      <polygon points="48,74 198,74 123,132"/>
+    </clipPath>
+  </defs>
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round">
+    <line x1="28" y1="90" x2="40" y2="90"/>
+    <line x1="24" y1="112" x2="40" y2="112"/>
+    <line x1="30" y1="134" x2="40" y2="134"/>
+  </g>
+  <g transform="translate(7, 7)">
+    <rect x="48" y="74" width="150" height="98" rx="8" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="4.5"/>
+  </g>
+  <rect x="48" y="74" width="150" height="98" rx="8" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="48,74 198,74 123,132" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <g clip-path="url(#si-01-flap)" stroke="#0A0A0A" stroke-width="2.25">
+    <line x1="68" y1="74" x2="118" y2="124"/>
+    <line x1="92" y1="74" x2="142" y2="124"/>
+    <line x1="116" y1="74" x2="166" y2="124"/>
+    <line x1="140" y1="74" x2="190" y2="124"/>
+  </g>
+  <rect x="148" y="138" width="36" height="20" rx="10" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5"/>
+</svg>

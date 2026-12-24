@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <g stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round">
+    <line x1="56" y1="158" x2="120" y2="195" stroke="#FFFFFF"/>
+    <line x1="184" y1="158" x2="120" y2="195" stroke="#FFFFFF"/>
+    <line x1="120" y1="45" x2="120" y2="66" stroke="#FFFFFF"/>
+  </g>
+  <!-- Back Center Tall Voxel -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="120,56 151.2,74 120,92 88.8,74" fill="#FFFFFF"/>
+    <polygon points="88.8,74 120,92 120,148 88.8,130" fill="#D4FF2A"/>
+    <polygon points="120,92 151.2,74 151.2,130 120,148" fill="#00C853"/>
+  </g>
+  <!-- Front Left Mid Voxel -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="88.8,110 120,128 88.8,146 57.6,128" fill="#FFFFFF"/>
+    <polygon points="57.6,128 88.8,146 88.8,176 57.6,158" fill="#00C853"/>
+    <polygon points="88.8,146 120,128 120,158 88.8,176" fill="#D4FF2A"/>
+  </g>
+  <!-- Front Right Low Voxel -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="151.2,110 182.4,128 151.2,146 120,128" fill="#FFFFFF"/>
+    <polygon points="120,128 151.2,146 151.2,176 120,158" fill="#D4FF2A"/>
+    <polygon points="151.2,146 182.4,128 182.4,158 151.2,176" fill="#00C853"/>
+  </g>
+  <!-- Front Center Anchor Voxel -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="120,132 151.2,150 120,168 88.8,150" fill="#FFFFFF"/>
+    <polygon points="88.8,150 120,168 120,192 88.8,174" fill="#D4FF2A"/>
+    <polygon points="120,168 151.2,150 151.2,174 120,192" fill="#00C853"/>
+  </g>
+  <line x1="104" y1="74" x2="136" y2="74" stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round"/>
+</svg>

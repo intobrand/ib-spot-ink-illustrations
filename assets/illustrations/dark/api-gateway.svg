@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <rect x="48" y="192" width="144" height="10" rx="5" fill="#383E3A"/>
+  <rect x="64" y="178" width="112" height="14" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="68" y="72" width="24" height="106" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="148" y="72" width="24" height="106" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M 60 72 L 180 72 L 180 54 Q 180 38 164 38 L 76 38 Q 60 38 60 54 Z" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M 92 178 L 92 114 A 28 28 0 0 1 148 114 L 148 178 Z" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <g stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round">
+    <line x1="80" y1="88" x2="80" y2="162"/>
+    <line x1="160" y1="88" x2="160" y2="162"/>
+    <line x1="84" y1="55" x2="156" y2="55"/>
+  </g>
+  <line x1="120" y1="158" x2="120" y2="112" stroke="#00C853" stroke-width="4.5" stroke-linecap="round"/>
+  <polyline points="109,123 120,111 131,123" fill="none" stroke="#00C853" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

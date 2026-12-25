@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+<!-- Fanned Tool Blade 1 (Left-Up: Probe / Screwdriver in Acid Lime) -->
+  <polygon points="84,132 54,58 72,50 104,126" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <line x1="65" y1="68" x2="78" y2="98" stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round"/>
+  <!-- Fanned Tool Blade 2 (Center-Up: Precision Wrench in White) -->
+  <path d="M 108 128 L 108 66 A 18 18 0 0 1 100 38 L 112 52 L 128 52 L 140 38 A 18 18 0 0 1 132 66 L 132 128 Z" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Fanned Tool Blade 3 (Right-Up: Code / Saw Blade in Acid Lime) -->
+  <polygon points="136,126 170,56 188,66 182,78 190,84 176,94 184,102 156,134" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Mode B +7,+7 Extrusion of Main Handle -->
+  <g transform="translate(7, 7)">
+    <rect x="44" y="128" width="152" height="54" rx="27" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="4.5"/>
+  </g>
+  <!-- Main Emerald Multi-Tool Handle -->
+  <rect x="44" y="128" width="152" height="54" rx="27" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Handle Center Emblem & Pivot Bolts -->
+  <circle cx="72" cy="155" r="11" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="72" cy="155" r="3.5" fill="#0A0A0A"/>
+  <rect x="98" y="145" width="44" height="20" rx="10" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="168" cy="155" r="11" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="168" cy="155" r="3.5" fill="#0A0A0A"/>
+</svg>

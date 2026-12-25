@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+<defs>
+    <clipPath id="si-40-boom-dark">
+      <rect x="52" y="104" width="136" height="22" rx="6"/>
+    </clipPath>
+  </defs>
+  <!-- Flush Ground Shadow Bar (0px gap) -->
+  <rect x="30" y="182" width="180" height="10" rx="5" fill="#383E3A"/>
+  <!-- Left Pillar -->
+  <rect x="40" y="76" width="32" height="106" rx="6" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="46" y="84" width="20" height="14" rx="4" fill="#00C853" stroke="#0A0A0A" stroke-width="2.25"/>
+  <!-- Right Pillar -->
+  <rect x="168" y="76" width="32" height="106" rx="6" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="174" y="84" width="20" height="14" rx="4" fill="#00C853" stroke="#0A0A0A" stroke-width="2.25"/>
+  <!-- Horizontal Safety Boom Arm -->
+  <rect x="52" y="104" width="136" height="22" rx="6" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <g clip-path="url(#si-40-boom-dark)">
+    <polygon points="74,104 90,104 78,126 62,126" fill="#0A0A0A"/>
+    <polygon points="108,104 124,104 112,126 96,126" fill="#0A0A0A"/>
+    <polygon points="142,104 158,104 146,126 130,126" fill="#0A0A0A"/>
+  </g>
+  <rect x="52" y="104" width="136" height="22" rx="6" fill="none" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Center Verified Shield Badge on Boom -->
+  <circle cx="120" cy="115" r="20" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5"/>
+  <polyline points="111,115 118,122 130,108" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Flush Pillar Bases -->
+  <rect x="34" y="168" width="44" height="14" rx="3" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="162" y="168" width="44" height="14" rx="3" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>

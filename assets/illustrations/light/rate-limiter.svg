@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+<!-- Horizontal pipeline behind valve -->
+  <rect x="28" y="128" width="184" height="32" rx="6" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Left raw burst bars (3 streams) -->
+  <g stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round">
+    <line x1="28" y1="104" x2="48" y2="104"/>
+    <line x1="28" y1="116" x2="42" y2="116"/>
+  </g>
+  <!-- Pipe flow segments -->
+  <rect x="38" y="138" width="38" height="12" rx="4" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="2.25"/>
+  <rect x="164" y="138" width="38" height="12" rx="4" fill="#00C853" stroke="#0A0A0A" stroke-width="2.25"/>
+  <!-- Flange collars -->
+  <rect x="80" y="120" width="14" height="48" rx="3" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="146" y="120" width="14" height="48" rx="3" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Central valve housing -->
+  <rect x="94" y="122" width="52" height="44" rx="4" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Vertical stem to gauge -->
+  <rect x="112" y="102" width="16" height="22" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Pressure Gauge Dial -->
+  <circle cx="120" cy="78" r="34" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <path d="M 96 78 A 24 24 0 0 1 120 54 L 120 78 Z" fill="#00C853" stroke="#0A0A0A" stroke-width="2.25" stroke-linejoin="round"/>
+  <path d="M 120 54 A 24 24 0 0 1 144 78 L 120 78 Z" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="2.25" stroke-linejoin="round"/>
+  <circle cx="120" cy="78" r="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.25"/>
+  <!-- Needle pointing to regulated threshold -->
+  <line x1="120" y1="78" x2="133" y2="63" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="120" cy="78" r="5" fill="#0A0A0A"/>
+  <!-- Valve center bolt -->
+  <circle cx="120" cy="144" r="9" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5"/>
+  <line x1="116" y1="144" x2="124" y2="144" stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round"/>
+</svg>

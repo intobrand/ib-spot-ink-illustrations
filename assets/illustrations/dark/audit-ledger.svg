@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+<!-- Continuous Perforated Receipt Tape (Serrated Top & Bottom) -->
+  <polygon points="56,36 72,48 88,36 104,48 120,36 136,48 152,36 168,48 184,36 184,204 168,192 152,204 136,192 120,204 104,192 88,204 72,192 56,204" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Left & Right Tractor-Feed Sprocket Holes -->
+  <g fill="#0A0A0A">
+    <circle cx="66" cy="68" r="3.5"/>
+    <circle cx="66" cy="96" r="3.5"/>
+    <circle cx="66" cy="124" r="3.5"/>
+    <circle cx="66" cy="152" r="3.5"/>
+    <circle cx="66" cy="176" r="3.5"/>
+    <circle cx="174" cy="68" r="3.5"/>
+    <circle cx="174" cy="96" r="3.5"/>
+    <circle cx="174" cy="124" r="3.5"/>
+    <circle cx="174" cy="152" r="3.5"/>
+    <circle cx="174" cy="176" r="3.5"/>
+  </g>
+  <!-- Emerald Timestamp Header Strip -->
+  <rect x="78" y="60" width="84" height="20" rx="4" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <line x1="88" y1="70" x2="128" y2="70" stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round"/>
+  <circle cx="150" cy="70" r="3.5" fill="#D4FF2A"/>
+  <!-- Audit Entry Rows -->
+  <g stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round">
+    <line x1="80" y1="96" x2="132" y2="96"/>
+    <line x1="144" y1="96" x2="160" y2="96"/>
+    <line x1="80" y1="112" x2="124" y2="112"/>
+    <line x1="144" y1="112" x2="160" y2="112"/>
+    <line x1="80" y1="128" x2="136" y2="128"/>
+    <line x1="144" y1="128" x2="160" y2="128"/>
+    <line x1="80" y1="142" x2="160" y2="142" stroke-dasharray="5 5"/>
+  </g>
+  <!-- Angled Acid Lime Verified Stamp Ribbon -->
+  <g transform="rotate(-10 120 166)">
+    <rect x="74" y="152" width="92" height="28" rx="6" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+    <polyline points="88,166 95,173 108,159" fill="none" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="118" y1="166" x2="152" y2="166" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>

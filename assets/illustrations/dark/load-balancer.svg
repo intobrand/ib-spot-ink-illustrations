@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+<!-- Upper & Lower Parallel Traffic Rails -->
+  <rect x="30" y="68" width="180" height="26" rx="13" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="30" y="146" width="180" height="26" rx="13" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Active Flow Segments -->
+  <rect x="128" y="74" width="68" height="14" rx="7" fill="#00C853" stroke="#0A0A0A" stroke-width="2.25"/>
+  <rect x="128" y="152" width="68" height="14" rx="7" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="2.25"/>
+  <rect x="44" y="74" width="38" height="14" rx="7" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="2.25"/>
+  <!-- Diagonal Crossover Switching Bridge -->
+  <polygon points="78,84 96,74 146,156 128,166" fill="#00C853" stroke="#0A0A0A" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Center Pivot Switch Gear -->
+  <circle cx="112" cy="120" r="22" fill="#D4FF2A" stroke="#0A0A0A" stroke-width="4.5"/>
+  <circle cx="112" cy="120" r="8" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="4.5"/>
+  <!-- Direction Chevrons on Output Ends -->
+  <polyline points="178,76 186,81 178,86" fill="none" stroke="#FFFFFF" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="178,154 186,159 178,164" fill="none" stroke="#0A0A0A" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Track Tie Bars -->
+  <g stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round">
+    <line x1="60" y1="108" x2="60" y2="132"/>
+    <line x1="164" y1="108" x2="164" y2="132"/>
+  </g>
+</svg>

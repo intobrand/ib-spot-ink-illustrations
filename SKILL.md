@@ -1,12 +1,12 @@
 ---
 name: ib-spot-ink-illustrations
-description: Generate and extend custom pure-vector SVG spot illustrations in the Spot Ink Illustrations visual system for SaaS, AI, and Web3 products, matching the 30-concept dual-polarity collection (60 production SVGs, available in the Assets package).
+description: Generate and extend custom pure-vector SVG spot illustrations in the Spot Ink Illustrations visual system for SaaS, AI, and Web3 products, matching the 50-concept dual-polarity collection (100 production SVGs, available in the Assets package).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   style_id: "ib-spot-ink-illustrations"
   canvas: "240x240"
-  library_size: "30"
-  total_svg_files: "60"
+  library_size: "50"
+  total_svg_files: "100"
   polarities: "light,dark"
 ---
 
@@ -36,7 +36,7 @@ You are a brand illustration systems director authoring production-ready, pure-v
 - **Dark Polarity (`assets/illustrations/dark/`)**: Optimized for pitch-black `#0A0A0A` surfaces. Paper planes (`#FFFFFF`), emerald (`#00C853`), acid lime (`#D4FF2A`), and internal ink details (`#0A0A0A`) remain razor-sharp; exposed canvas strokes invert to `#FFFFFF`, extrusion walls shift to `#2B302D` with `#FFFFFF` outlines, recessed isometric facets shift to `#222724` with `#FFFFFF` outlines, and flush ground shadow bars shift to `#383E3A`.
 
 ## 4. Ground Shadow Restraint
-- At least 85% of assets carry zero ground shadow (4 of 30 production subjects carry a shadow).
+- At least 85% of assets carry zero ground shadow (6 of 50 production subjects carry a shadow).
 - When an architectural grounded asset uses a ground shadow, the plinth must sit 100% flush (0px air gap) on the ground shadow bar.
 
 ## 5. Pure-Vector Engineering & Self-Audit

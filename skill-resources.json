@@ -1,0 +1,84 @@
+{
+  "name": "ib-spot-ink-illustrations",
+  "version": "1.1.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1114,
+      "sha256": "e6e310066de3503d76d600a9d56f7f96900cd6fb80127e3408fdc8d3b647fd92"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 823,
+      "sha256": "98e5eefb7a1a5e1e6e90bdbb21ffcd2639fa634090e207cc36f5c82d6fbb8e59"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 3412,
+      "sha256": "e4fdbdbce63295d3cea5f8fa49ea1455875722e8ebdb94e6ba7929a7fba205ca"
+    },
+    {
+      "id": "resource:examples/01-turbo-inbox.svg",
+      "path": "examples/01-turbo-inbox.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1203,
+      "sha256": "0eabb2472f80e3da0555429b64a1c2dc0da938bf19147bac9e274fb05a1a927d"
+    },
+    {
+      "id": "resource:examples/02-neural-prism.svg",
+      "path": "examples/02-neural-prism.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 976,
+      "sha256": "7044c77e786a635042ecdd013010445aae318d5cab5746848ea3ad6be4ba372f"
+    },
+    {
+      "id": "resource:examples/07-stack-engine.svg",
+      "path": "examples/07-stack-engine.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1325,
+      "sha256": "d0cd65cd7d4304b037330fc648f9ecac1e87ea3839fcb73997daed6b67cbfef7"
+    },
+    {
+      "id": "resource:examples/27-feature-flag.svg",
+      "path": "examples/27-feature-flag.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1975,
+      "sha256": "674277f60e77aad04911355be9e590454ca9e9e5e495034be46cac6e835cc437"
+    },
+    {
+      "id": "resource:presets/canvas-frame-240px.svg",
+      "path": "presets/canvas-frame-240px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1190,
+      "sha256": "727d01c48992366ddcf3c4279ad1536b87bf47c9e3cbbb41e10383dcf9131827"
+    },
+    {
+      "id": "resource:presets/keyline-grid-240px.svg",
+      "path": "presets/keyline-grid-240px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1190,
+      "sha256": "727d01c48992366ddcf3c4279ad1536b87bf47c9e3cbbb41e10383dcf9131827"
+    },
+    {
+      "id": "resource:scripts/illustration_audit.py",
+      "path": "scripts/illustration_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 2328,
+      "sha256": "e99142ba9af8f4645fd8859b61a12b93e15717a6116ad486cf1246b35a757213"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 1560,
+      "sha256": "1de4c79fd89873d74a8c1b530fb7dda0f2addc1ba364e9b0c4e6fe86dcc2dec0"
+    }
+  ]
+}

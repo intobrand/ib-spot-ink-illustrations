@@ -23,7 +23,7 @@ You are a brand illustration systems director authoring production-ready, pure-v
   3. **Relationships**: Unified -45 deg top-left global light source, dual stroke hierarchy (4.5px outer contours, 2.25px internal details), zero exterior floating dots, and single-color paths with zero double-stroke overlap.
 
 ## 2. Canvas & Optical Keyline Grid
-- **ViewBox**: `viewBox="0 0 240 240"` (transparent background, safe live area `24..216`). Reference `assets/keyline-grid-240px.svg`.
+- **ViewBox**: `viewBox="0 0 240 240"` (transparent background, safe live area `24..216`). Reference `presets/keyline-grid-240px.svg`.
 - **Optical Envelopes** centered at `(120, 120)`:
   - Square: `144x144` (`48..192`)
   - Circle: `diameter 164` (`r=82`)
@@ -32,8 +32,8 @@ You are a brand illustration systems director authoring production-ready, pure-v
   - Diagonal: `158x158` (`41..199`)
 
 ## 3. Dual-Polarity Adaptation (Light + Dark)
-- **Light Polarity (`assets/illustrations/light/`)**: Pure `#0A0A0A` ink contours, `#FFFFFF` planes, `#00C853` signal emerald, and `#D4FF2A` acid lime highlights.
-- **Dark Polarity (`assets/illustrations/dark/`)**: Optimized for pitch-black `#0A0A0A` surfaces. Paper planes (`#FFFFFF`), emerald (`#00C853`), acid lime (`#D4FF2A`), and internal ink details (`#0A0A0A`) remain razor-sharp; exposed canvas strokes invert to `#FFFFFF`, extrusion walls shift to `#2B302D` with `#FFFFFF` outlines, recessed isometric facets shift to `#222724` with `#FFFFFF` outlines, and flush ground shadow bars shift to `#383E3A`.
+- **Light Polarity (`output/illustrations/light/`)**: Pure `#0A0A0A` ink contours, `#FFFFFF` planes, `#00C853` signal emerald, and `#D4FF2A` acid lime highlights.
+- **Dark Polarity (`output/illustrations/dark/`)**: Optimized for pitch-black `#0A0A0A` surfaces. Paper planes (`#FFFFFF`), emerald (`#00C853`), acid lime (`#D4FF2A`), and internal ink details (`#0A0A0A`) remain razor-sharp; exposed canvas strokes invert to `#FFFFFF`, extrusion walls shift to `#2B302D` with `#FFFFFF` outlines, recessed isometric facets shift to `#222724` with `#FFFFFF` outlines, and flush ground shadow bars shift to `#383E3A`.
 
 ## 4. Ground Shadow Restraint
 - At least 85% of assets carry zero ground shadow (6 of 50 production subjects carry a shadow).

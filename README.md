@@ -1,11 +1,17 @@
 # Spot Ink Illustrations
 
-Spot Ink Illustrations pairs 50 geometric spot illustrations with light and dark SVG artwork for each subject. The 240 × 240 illustrations cover SaaS, AI, and Web3 products with two stroke weights and four primary print colors.
+Product v1.1.0 · 50 designs · [Preview the collection](https://intobrand.design/illustrations/spot-ink) · [Download all 50 designs](https://intobrand.design/spot-ink-assets.zip)
 
-Use the illustrations for feature cards, onboarding, and editorial layouts. The light artwork is intended for pale backgrounds, and the dark artwork for #0A0A0A.
+Use two stroke weights and four print colors for a geometric spot illustration. Check both polarities against the same geometry.
 
-This package combines all 100 production SVGs and the matching Style Skill. Start with `assets/manifest.json` for the asset catalogue or `SKILL.md` for style extension. The four examples are anchors, not additional production subjects.
+## Install the design skill
 
-The intobrand Free Commercial License v1.0 permits commercial and client use, modification, and compatible extension. Do not redistribute standalone assets or the Skill as a library. See LICENSE.txt for the complete terms. Showcase banners are display-only and are not part of the downloads.
+```sh
+npx skills add intobrand/ib-spot-ink-illustrations
+```
 
-Version 1.1.0 adds 20 subjects (40 new SVGs); the 30 existing subjects remain unchanged.
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
+
+## License
+
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.
